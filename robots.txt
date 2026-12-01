@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://beckheadpropertyfinanceltd.shop/sitemap.xml
